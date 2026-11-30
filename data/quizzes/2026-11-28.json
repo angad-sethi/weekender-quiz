@@ -1,0 +1,227 @@
+{
+  "weekendOf": "2026-11-28",
+  "title": "Good Weekend - November 28",
+  "source": {
+    "author": "Brian Yatman",
+    "publication": "Good Weekend, Sydney Morning Herald",
+    "url": "https://www.smh.com.au/good-weekend"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "text",
+      "question": "What's the word for a baby owl?",
+      "answer": "Owlet",
+      "acceptableAnswers": ["Owlets"],
+      "matchType": "exact"
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "question": "The rand is the official currency of which country?",
+      "answer": "South Africa",
+      "acceptableAnswers": ["RSA", "Republic of South Africa"]
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "question": "Chris Hemsworth does not play an Australian in which film: Ghostbusters (2016); Men in Black: International (2019); Extraction (2020)?",
+      "options": ["Ghostbusters", "Men in Black: International", "Extraction"],
+      "answer": "Men in Black: International"
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "question": "Which household staple is a clear, colourless solution typically containing 4 to 8 per cent acetic acid in water?",
+      "answer": "White vinegar (or distilled vinegar)",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["vinegar|vineger|vinigar"]
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "question": "In 1868, the first Australian sports team to tour overseas consisted of 13 First Nations men. What sport did they play?",
+      "answer": "Cricket",
+      "acceptableAnswers": ["Criket"],
+      "matchType": "exact"
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "question": "Which Talking Heads song begins: Ah, watch out/You might get what you're after?",
+      "answer": "Burning Down the House",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "question": "Which beverage is typically served in a demi-tasse?",
+      "answer": "Coffee (espresso)",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["coffe|cofee|espresso|expresso"]
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "question": "Which Australian native shrubs are commonly known as spider flowers: grevilleas, myrtles or proteas?",
+      "options": ["Grevilleas", "Myrtles", "Proteas"],
+      "answer": "Grevilleas"
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "question": "What rhyme for \"cradle\" is a type of spoon?",
+      "answer": "Ladle",
+      "acceptableAnswers": ["Ladel", "Soup ladle"],
+      "matchType": "exact"
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "question": "Fashion-wise, what are \"sneakerinas\"?",
+      "answer": "Hybrid shoes featuring a ballet-flat upper mounted on a rubber sneaker sole",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": [
+        "sneaker|trainer|runner|running|jogger|sandshoe|tennis shoe|athletic",
+        "ballet|ballerina|flat"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "question": "What is the best-known object in the Kuiper Belt, a region of space beyond the orbit of Neptune?",
+      "answer": "Pluto",
+      "acceptableAnswers": ["Dwarf planet Pluto"]
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "question": "What did a recent public inquiry describe as the \"worst, riskiest and most costly Australian defence decision ever\"?",
+      "answer": "The AUKUS submarine deal",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["aukus|aukas|auckus|submarine|nuclear sub"]
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "question": "Abdul El-Sayed was recently elected senator of which US state?",
+      "answer": "Michigan",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "question": "Which baked dessert combines buttered bread with raisins, egg custard and spices?",
+      "answer": "Bread-and-butter pudding",
+      "acceptableAnswers": ["Bread and butter pudding", "Bread & butter pudding", "Bread pudding"]
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "question": "Who is the only Oscar winner for both acting and screenwriting?",
+      "answer": "Emma Thompson",
+      "acceptableAnswers": ["Thompson"]
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "question": "Which shelled, semi-aquatic reptiles are grouped alongside tortoises and marine turtles?",
+      "answer": "Terrapins",
+      "acceptableAnswers": ["Terrapin"]
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "question": "Which British Royal Navy tradition ended on July 31, 1970, known as \"Black Tot Day\"?",
+      "answer": "The issuing of the daily rum ration (or \"tot\") to sailors",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["rum|grog|alcohol|liquor|booze"]
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "question": "Which element was first distilled from human urine in the late 1660s?",
+      "answer": "Phosphorus",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "question": "\"Ascensor\", \"erebeta\" and \"hiss\" are the Spanish, Japanese and Swedish words for ... what?",
+      "answer": "Elevator/lift",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["elevator|elevater|lift"]
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "question": "The coin-collecting sound effect in Charli XCX's Boys (2017) is from which 1985 video game?",
+      "answer": "Super Mario Bros",
+      "acceptableAnswers": ["Super Mario Brothers", "Super Mario", "Mario Bros", "Mario Brothers"]
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "question": "Which type of cloud is thin, wispy and can signal a warm front: cirrus, cumulus or nimbus?",
+      "options": ["Cirrus", "Cumulus", "Nimbus"],
+      "answer": "Cirrus"
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "question": "Name two of the four March sisters in Louisa May Alcott's novel Little Women.",
+      "answer": "Meg, Jo, Beth, Amy (any two)",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": [
+        "meg|margaret|jo|beth",
+        "meg|margaret|jo|amy",
+        "meg|margaret|beth|amy",
+        "jo|beth|amy"
+      ]
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "question": "Encephalitis is an inflammation of which organ?",
+      "answer": "The brain",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "question": "True or false: field hockey players may hit the ball with the rounded side of their stick?",
+      "options": ["True", "False"],
+      "answer": "False"
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "question": "What percentage of Australia's landmass does Tasmania make up?",
+      "answer": "1 per cent (about 0.9 per cent)",
+      "acceptableAnswers": [
+        "1",
+        "1%",
+        "1 %",
+        "1 per cent",
+        "1 percent",
+        "One",
+        "One per cent",
+        "One percent",
+        "About 1%",
+        "About 1 per cent",
+        "0.9",
+        "0.9%",
+        "0.9 per cent",
+        "0.9 percent"
+      ],
+      "matchType": "exact"
+    }
+  ]
+}
