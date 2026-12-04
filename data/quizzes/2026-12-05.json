@@ -1,0 +1,208 @@
+{
+  "weekendOf": "2026-12-05",
+  "title": "Good Weekend - December 5",
+  "source": {
+    "author": "Brian Yatman",
+    "publication": "Good Weekend, Sydney Morning Herald",
+    "url": "https://www.smh.com.au/good-weekend"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "text",
+      "question": "Which firework is named after a Catholic saint?",
+      "answer": "The Catherine wheel",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["cath|kath", "wheel"]
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "question": "Do stalactites grow upwards or downwards?",
+      "options": ["Upwards", "Downwards"],
+      "answer": "Downwards"
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "question": "In which Middle Eastern country is Oil Nationalisation Day a public holiday?",
+      "answer": "Iran",
+      "acceptableAnswers": ["Islamic Republic of Iran"],
+      "matchType": "exact"
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "question": "Which Australian batsman developed the \"slog sweep\" shot in the late 1990s?",
+      "answer": "Steve Waugh",
+      "acceptableAnswers": ["Stephen Waugh"]
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "question": "Would a doe-foot applicator typically be used by a chef, makeup artist or veterinarian?",
+      "options": ["Chef", "Makeup artist", "Veterinarian"],
+      "answer": "Makeup artist"
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "question": "In which 2014 film does Rosamund Pike star as Amy Dunne, writer and diarist?",
+      "answer": "Gone Girl",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "question": "Following World War I, which dog breed was officially registered by the UK Kennel Club under the name \"Alsatian Wolf Dog\"?",
+      "answer": "German Shepherd",
+      "acceptableAnswers": ["German Shepherd Dog"]
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "question": "A hands-off parenting style where children are given the freedom to solve problems is known as benign ... what?",
+      "answer": "Neglect",
+      "acceptableAnswers": ["Benign neglect"]
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "question": "The city of Boston is in which US state?",
+      "answer": "Massachusetts",
+      "acceptableAnswers": ["MA"]
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "question": "What is stored in a tack room?",
+      "answer": "Horse-riding equipment",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": [
+        "horse|riding|equestrian|saddle|bridle|harness|rein|stirrup",
+        "equip|gear|tack|saddle|bridle|harness|rein|stirrup|stuff|supplies|accessor|kit"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "question": "Match the FTL (faster-than-light) technology to the sci-fi franchise: hyperdrive, tachyon drive, warp drive; Red Dwarf, Star Wars, Star Trek. (Answer with the three franchises in the order of the technologies.)",
+      "answer": "Star Wars, Red Dwarf, Star Trek",
+      "acceptableAnswers": [],
+      "matchType": "ordered"
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "question": "What fifth \"basic taste\" is sometimes listed alongside sweet, sour, salty and bitter?",
+      "answer": "Umami",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["umami|unami|umame|oomami|savour|savor"]
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "question": "Which Catholic priest co-hosted the Triple J radio show Sunday Night Safran from 2005 to 2015?",
+      "answer": "Father Bob Maguire",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["bob|maguire|mcguire|macguire"]
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "question": "Does the Ganges flow into the Andaman Sea, the Bay of Bengal or the Arabian Sea?",
+      "options": ["Andaman Sea", "Bay of Bengal", "Arabian Sea"],
+      "answer": "Bay of Bengal"
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "question": "Who is the co-founder, president and CEO of US tech company Nvidia?",
+      "answer": "Jensen Huang",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["huang|hwang"]
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "question": "The world's longest stretch of straight railway track traverses which plain?",
+      "answer": "The Nullarbor Plain",
+      "acceptableAnswers": ["Nullarbor"]
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "question": "According to the 2003 song by Fountains of Wayne, whose \"mom has got it going on\"?",
+      "answer": "Stacy's (Stacy's Mom)",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["stac"]
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "question": "Which marinade is made from soy sauce, sake and mirin?",
+      "answer": "Teriyaki",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["teriyak|teryak|terriyak|teriak|terayak"]
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "question": "What was the cover price of The Age and The Sydney Morning Herald in May 1982: 25, 35 or 45c?",
+      "options": ["25c", "35c", "45c"],
+      "answer": "25c"
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "question": "Which classic card game uses a pegboard to keep score?",
+      "answer": "Cribbage",
+      "acceptableAnswers": ["Crib"]
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "question": "The family Anatidae consists of ducks, geese and what other birds?",
+      "answer": "Swans",
+      "acceptableAnswers": ["Swan"],
+      "matchType": "exact"
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "question": "What did LA's Hollywood sign originally read when it was erected in 1923?",
+      "answer": "Hollywoodland",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "question": "Who in 2007 became, at age 25, the youngest woman elected to the Australian federal parliament?",
+      "answer": "Sarah Hanson-Young",
+      "acceptableAnswers": ["Hanson-Young"]
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "question": "\"Abstractionist\", \"dipper\" and \"finger-smith\" are old-fashioned terms for what type of criminal?",
+      "answer": "Pickpocket",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "question": "What do you have if you are suffering from onychocryptosis?",
+      "answer": "An ingrown toenail (usually on the big toe)",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["ingrow|in-grow|in grow", "nail"]
+    }
+  ]
+}
