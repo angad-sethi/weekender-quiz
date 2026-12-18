@@ -1,0 +1,212 @@
+{
+  "weekendOf": "2026-12-19",
+  "title": "Good Weekend - December 19",
+  "source": {
+    "author": "Brian Yatman",
+    "publication": "Good Weekend, Sydney Morning Herald",
+    "url": "https://www.smh.com.au/good-weekend"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "text",
+      "question": "Which vitamin is also called \"ascorbic acid\"?",
+      "answer": "Vitamin C",
+      "acceptableAnswers": ["C", "Vit C", "Vitamin-C"],
+      "matchType": "exact"
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "question": "Alligators are native to which two continents?",
+      "answer": "Asia and North America",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["asia", "north amer|n america|n. america|northern america"]
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "question": "Who preceded Marc Fennell as host of SBS quiz show Mastermind Australia?",
+      "answer": "Jennifer Byrne",
+      "acceptableAnswers": ["Byrne", "Jenny Byrne"]
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "question": "Does \"sparrow's fart\" refer to early morning, early evening or midnight?",
+      "options": ["Early morning", "Early evening", "Midnight"],
+      "answer": "Early morning"
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "question": "Located in Washington State, the world's largest building by volume is used to assemble what?",
+      "answer": "Commercial and military aircraft (Boeing Everett Factory)",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["plane|aircraft|jet|boeing|airliner|747|777"]
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "question": "Cliff Young won the inaugural Sydney to Melbourne ultramarathon in 1983. Was he a forklift operator, a postman or a potato farmer?",
+      "options": ["Forklift operator", "Postman", "Potato farmer"],
+      "answer": "Potato farmer"
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "question": "Which Arctic Monkeys song begins \"I wanna be your vacuum cleaner/Breathin' in your dust\"?",
+      "answer": "I Wanna Be Yours",
+      "acceptableAnswers": ["I Want to Be Yours", "Wanna Be Yours"]
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "question": "What was the capital of West Germany before reunification in 1990?",
+      "answer": "Bonn",
+      "acceptableAnswers": ["Bon"],
+      "matchType": "exact"
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "question": "Which Jane Austen novel describes the travails of the Dashwood sisters?",
+      "answer": "Sense and Sensibility",
+      "acceptableAnswers": ["Sense & Sensibility"]
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "question": "Is Alpha Centauri, Sirius or Canopus the brightest star in the southern sky?",
+      "options": ["Alpha Centauri", "Sirius", "Canopus"],
+      "answer": "Sirius"
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "question": "The Rhodesian Ridgeback was originally bred to hunt and bring to bay which animals?",
+      "answer": "Lions",
+      "acceptableAnswers": ["Lion"]
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "question": "What is the plural of \"Mr\"?",
+      "answer": "Messrs",
+      "acceptableAnswers": ["Messieurs"]
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "question": "Who or what connects London's Tate Gallery and the humble sugar cube?",
+      "answer": "Sir Henry Tate, whose fortune (built largely on the UK patent for cubed sugar) funded the gallery",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": [
+        "henry|lyle|found|fund|financ|fortune|patent|magnate|merchant|baron|refiner|tycoon|benefactor|philanthrop|donat|made his money|sugar business|sugar company|sugar trade|sugar money|mr tate|sir tate|same person|same man|named after"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "question": "\"Madam, I'm Adam\" is an example of ... what?",
+      "answer": "A palindrome",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "question": "Which illegal drug was first introduced in the 1890s by Bayer AG as a substitute for morphine?",
+      "answer": "Heroin",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "question": "What is the name of the nut, or fruit, produced by an oak tree?",
+      "answer": "Acorn",
+      "acceptableAnswers": ["Acorns"]
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "question": "Which sporting trophy is known as the Venus Rosewater Dish?",
+      "answer": "The women's singles trophy at Wimbledon",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["wimbledon|wimbeldon|wimbleton", "women|woman|ladies|lady|female"]
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "question": "Who plays Magdalene Shaw in the Fast and the Furious films?",
+      "answer": "Helen Mirren",
+      "acceptableAnswers": ["Mirren", "Dame Helen Mirren"]
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "question": "Between a maze and a labyrinth, which one has a single winding path, and which has branching paths?",
+      "options": [
+        "A maze has a single path; a labyrinth has branching paths",
+        "A labyrinth has a single path; a maze has branching paths"
+      ],
+      "answer": "A labyrinth has a single path; a maze has branching paths"
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "question": "What am I doing in a photo if I'm \"smizing\"?",
+      "answer": "Smiling with my eyes while keeping my mouth relaxed or neutral",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["smil|smirk|grin", "eye"]
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "question": "According to their tagline, which Australian savoury snacks have \"flavour you can see\"?",
+      "answer": "Arnott's Shapes",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["shape"]
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "question": "Gozo is the second-largest island of which Mediterranean country?",
+      "answer": "Malta",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "question": "Which singer's bid to trademark the title \"Queen of Christmas\" was rejected in 2022?",
+      "answer": "Mariah Carey",
+      "acceptableAnswers": ["Carey", "Mariah"]
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "question": "A charm of hummingbirds, a parliament of owls, a conspiracy of ... what?",
+      "answer": "Ravens",
+      "acceptableAnswers": ["Raven"]
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "question": "The GLAM sector includes which four types of public institutions?",
+      "answer": "Galleries, libraries, archives and museums",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": [
+        "galler|galer|gallar",
+        "librar|libar|libra",
+        "archiv|achiv",
+        "museum|musuem|musem"
+      ]
+    }
+  ]
+}
