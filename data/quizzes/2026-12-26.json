@@ -1,0 +1,98 @@
+{
+  "weekendOf": "2026-12-26",
+  "title": "Good Weekend - December 26 (Kid's Quiz)",
+  "source": {
+    "author": "Brian Yatman",
+    "publication": "Good Weekend, Sydney Morning Herald",
+    "url": "https://www.smh.com.au/good-weekend"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "text",
+      "question": "Which two primary colours are mixed to make green?",
+      "answer": "Blue and yellow",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["blue", "yellow|yelow"]
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "question": "Which creature from Greek mythology had snakes for hair?",
+      "answer": "Medusa",
+      "acceptableAnswers": []
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "question": "What is the capital of India: Kolkata, Mumbai or New Delhi?",
+      "options": ["Kolkata", "Mumbai", "New Delhi"],
+      "answer": "New Delhi"
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "question": "Which video game is set in the kingdom of Hyrule?",
+      "answer": "The Legend of Zelda",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["zelda"]
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "question": "Put these dogs in order of size from smallest to largest: greyhound, Italian greyhound, whippet.",
+      "answer": "Italian greyhound, whippet, greyhound",
+      "acceptableAnswers": [
+        "Italian greyhound, whippet and greyhound",
+        "Italian greyhound, whippet, and greyhound",
+        "Italian greyhound, whippet & greyhound",
+        "Italian greyhound whippet greyhound",
+        "Italian, whippet, greyhound",
+        "Italian, whippet and greyhound"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "question": "Rearrange the letters of \"snake\" to find a way of moving quietly.",
+      "answer": "Sneak",
+      "acceptableAnswers": ["Sneaking"],
+      "matchType": "exact"
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "question": "Which is the longest river in Australia?",
+      "answer": "The Murray River",
+      "acceptableAnswers": ["Murray", "Muray", "Muray River"],
+      "matchType": "exact"
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "question": "In November 2026, 14-year-old Leihani Zoric became the first Indigenous Australian open world champion in which sport?",
+      "answer": "Surfing",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["surf"]
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "question": "In what kind of factory does Charlie's father work at in Roald Dahl's book Charlie and the Chocolate Factory?",
+      "answer": "A toothpaste factory",
+      "acceptableAnswers": [],
+      "matchType": "keywords",
+      "keywords": ["toothpaste|tooth paste|tooth-paste"]
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "question": "Is the largest animal that has ever lived a fish, mammal or reptile?",
+      "options": ["Fish", "Mammal", "Reptile"],
+      "answer": "Mammal"
+    }
+  ]
+}
